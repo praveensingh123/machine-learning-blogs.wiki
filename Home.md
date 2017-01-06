@@ -1,3 +1,7 @@
+Article: Installation of caffe
+https://github.com/BVLC/caffe/wiki/Ubuntu-14.04-VirtualBox-VM
+
+
 Article: Probability introduction
 http://stattrek.com/probability/what-is-probability.aspx?Tutorial=Stat
 
