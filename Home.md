@@ -1,3 +1,6 @@
+Article: Issues in installing OpenAiGym
+https://github.com/openai/gym/issues/11
+
 Article: Installation of caffe
 https://github.com/BVLC/caffe/wiki/Ubuntu-14.04-VirtualBox-VM
 
